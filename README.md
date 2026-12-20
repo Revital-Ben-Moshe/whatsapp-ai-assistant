@@ -33,6 +33,7 @@ A WhatsApp assistant powered by Claude that knows the business: services, case s
 
 ## Key capabilities
 
+- **Welcome visual on first contact:** a new prospect first sees the business at a glance, then the answer
 - **Answers in seconds, 24/7,** in Hebrew or in the language the prospect writes in
 - **Matches case studies to the prospect's field:** an accounting office gets the accounting automation case, a retailer gets the BI dashboard
 - **Lead capture:** name, business, need and preferred time are saved, and I get a WhatsApp alert
@@ -70,7 +71,7 @@ flowchart LR
 
 ## Tests
 
-10 automated tests run the whole flow with simulated WhatsApp messages and a simulated AI, without network or keys: signature check, handshake, conversation memory, duplicate delivery, lead capture and alert, fallback on errors, non-text messages and conversation reset.
+11 automated tests run the whole flow with simulated WhatsApp messages and a simulated AI, without network or keys: signature check, handshake, conversation memory, duplicate delivery, lead capture and alert, fallback on errors, non-text messages, conversation reset and the welcome image.
 
 ```bash
 npm install
@@ -81,6 +82,7 @@ npm test
 
 | Path | What it holds |
 |---|---|
+| `public/welcome.jpg` | Welcome image sent on first contact and shown on the landing page |
 | `knowledge/business.md` | What the assistant knows: services, case studies, how we work |
 | `src/bot.mjs` | System prompt, the `save_lead` tool and the Claude conversation loop |
 | `src/app.mjs` | Webhook handling, dedupe, history, lead alerts |
@@ -100,6 +102,7 @@ Node.js · Claude API (Claude Opus 5.5) · WhatsApp Cloud API (Meta Graph API) �
 | 2026-12-20 | Run the bot on a dedicated side number that is not used in the WhatsApp app, so it can be registered to the Cloud API | Revital |
 | 2026-12-20 | Positioning: "systems for businesses", not "small businesses" | Revital |
 | 2026-12-20 | The bot never quotes prices; pricing is set after the introductory call | Revital |
+| 2026-12-20 | New prospects get the business's marketing image before the first answer; the next step offered is a diagnostic meeting with a live demo | Revital |
 | 2026-12-20 | Shown in the portfolio as a WhatsApp link only, not as a public web chat, to avoid API cost abuse | Revital |
 
 <div dir="rtl">

@@ -20,6 +20,8 @@ function getApp() {
     leadTemplateLanguage: env("LEAD_TEMPLATE_LANGUAGE") ?? "he",
     adminToken: env("ADMIN_TOKEN"),
     effort: env("CLAUDE_EFFORT") ?? "low",
+    // Netlify sets URL to the site's main address; the image is served from public/welcome.jpg
+    welcomeImageUrl: env("WELCOME_IMAGE_URL") ?? (env("URL") ? `${env("URL")}/welcome.jpg` : undefined),
   };
   app = createApp({
     config,

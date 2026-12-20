@@ -81,6 +81,9 @@ export function createWhatsAppClient({ phoneNumberId, accessToken, apiVersion = 
         await post({ to, type: "text", text: { body: part, preview_url: true } });
       }
     },
+    async sendImage(to, link, caption = "") {
+      await post({ to, type: "image", image: caption ? { link, caption } : { link } });
+    },
     async markRead(messageId) {
       await post({ status: "read", message_id: messageId });
     },

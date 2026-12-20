@@ -65,6 +65,10 @@ export function createApp(deps) {
     }
 
     await store.setConversation(msg.from, { messages: result.messages, updatedAt: now() });
+    // First contact ever: show the business at a glance before the answer.
+    if (!saved && config.welcomeImageUrl) {
+      await whatsapp.sendImage(msg.from, config.welcomeImageUrl).catch((e) => log.warn("welcome image failed", e.message));
+    }
     await whatsapp.sendText(msg.from, result.reply);
   }
 

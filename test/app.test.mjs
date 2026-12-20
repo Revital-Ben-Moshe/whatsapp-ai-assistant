@@ -49,6 +49,7 @@ function fakeWhatsApp() {
     sent,
     async sendText(to, text) { sent.push({ kind: "text", to, text }); },
     async markRead(id) { sent.push({ kind: "read", id }); },
+    async sendImage(to, link) { sent.push({ kind: "image", to, link }); },
     async sendTemplate(to, name, lang, params) { sent.push({ kind: "template", to, name, params }); },
   };
 }
@@ -198,4 +199,14 @@ test("helpers: signature, parsing, long text splitting", () => {
   const parts = splitText(long);
   assert.ok(parts.length > 1);
   assert.ok(parts.every((p) => p.length <= 4000));
+});
+
+test("the welcome image is sent once, before the first answer only", async () => {
+  const claude = fakeClaude([text("שלום!"), text("המשך")]);
+  const { app, whatsapp } = makeApp(claude, { config: { ...config, welcomeImageUrl: "https://bot.example/welcome.jpg" } });
+  await app.handleWebhook(signedRequest(payload("היי")));
+  await app.handleWebhook(signedRequest(payload("עוד שאלה", { id: "wamid.2" })));
+  const out = whatsapp.sent.filter((s) => s.kind !== "read").map((s) => s.kind);
+  assert.deepEqual(out, ["image", "text", "text"]);
+  assert.equal(whatsapp.sent.find((s) => s.kind === "image").link, "https://bot.example/welcome.jpg");
 });

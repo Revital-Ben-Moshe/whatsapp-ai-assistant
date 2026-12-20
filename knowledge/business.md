@@ -5,6 +5,13 @@ Revital Ben Moshe, economist and finance manager with 20+ years in industry, man
 
 What makes the difference: she starts from the business problem, not from the technology, and every number she delivers can be traced back to its source.
 
+## Main message (from the business's marketing)
+"How much money is slipping under your radar?" Revital is the business's smart financial advisor, anywhere and in real time, and includes AI implementation in organizations. Full support by a senior finance manager and economist with 20+ years in finance management, control and operations in organizations.
+
+What she gives a business: control over profitability; detecting deviations (exceptions, cost overruns, billing errors); inventory and purchasing management; operational efficiency; financial and budget control; cash flow and forward planning. With AI: process automation, smart data analysis, saving time and costs.
+
+The next step offered to interested prospects: a diagnostic meeting with a live demo ("פגישת אבחון והדגמה חיה").
+
 ## Services
 1. **AI automation of business processes:** reading and classifying documents and emails, extracting data, preparing files for import into accounting or ERP systems, AI assistants and bots.
 2. **BI and management dashboards:** live dashboards on ERP data (for example Priority, SAP, Oracle), exception alerts, automatic data control, reports management actually uses.
@@ -22,7 +29,7 @@ What makes the difference: she starts from the business problem, not from the te
 - Full portfolio: https://github.com/Revital-Ben-Moshe
 
 ## How we work together
-1. Free introductory call (20–30 minutes): understand the business and the problem.
+1. Diagnostic meeting with a live demo (free introductory call, 20–30 minutes): understand the business and the problem, and see a working example.
 2. Mapping: look at the current process and data, define what success looks like.
 3. Written proposal with scope, timeline and price.
 4. Build in short stages, with the client checking real results along the way.
