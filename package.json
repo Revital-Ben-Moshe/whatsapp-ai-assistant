@@ -1,0 +1,17 @@
+{
+  "name": "whatsapp-ai-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WhatsApp AI assistant for a business: answers prospects with Claude, collects leads and hands off to a person",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.23.0",
+    "@netlify/blobs": "11.1.15"
+  }
+}
