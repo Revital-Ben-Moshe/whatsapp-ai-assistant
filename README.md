@@ -2,7 +2,7 @@
 
 <p align="center"><b>An AI assistant that answers business prospects on WhatsApp, shows them matching case studies, collects lead details and hands off to a person.</b></p>
 
-<p align="center"><a href="https://wa.me/972508806665"><img src="https://img.shields.io/badge/WhatsApp-050--8806665-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp 050-8806665"></a></p>
+<p align="center"><img src="https://img.shields.io/badge/status-connecting%20to%20WhatsApp-c47a0a?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Status: connecting to WhatsApp"></p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/status-built%20%26%20tested%20·%20connecting%20the%20number-f0a020" alt="status: built and tested, connecting the number">
