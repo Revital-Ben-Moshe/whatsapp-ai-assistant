@@ -2,10 +2,7 @@
 
 <p align="center"><b>An AI assistant that answers business prospects on WhatsApp, shows them matching case studies, collects lead details and hands off to a person.</b></p>
 
-<p align="center"><img src="https://img.shields.io/badge/status-connecting%20to%20WhatsApp-c47a0a?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Status: connecting to WhatsApp"></p>
-
 <p align="center">
-<img src="https://img.shields.io/badge/status-built%20%26%20tested%20·%20connecting%20the%20number-f0a020" alt="status: built and tested, connecting the number">
 <img src="https://img.shields.io/badge/Claude%20API-D97757?logo=anthropic&logoColor=white" alt="Claude API">
 <img src="https://img.shields.io/badge/WhatsApp%20Cloud%20API-25D366?logo=whatsapp&logoColor=white" alt="WhatsApp Cloud API">
 <img src="https://img.shields.io/badge/Netlify%20Functions-00C7B7?logo=netlify&logoColor=white" alt="Netlify Functions">
@@ -24,7 +21,6 @@
 | **הלקוח** | העסק שלי לפתרונות AI: הבוט עונה לאנשים שפונים אליי |
 | **התפקיד שלי** | עיצוב השיחה, בסיס הידע, פיתוח, אבטחה והעלאה לאוויר |
 | **ערוץ** | WhatsApp Business Platform (Cloud API) על מספר ייעודי |
-| **סטטוס** | נבנה ומכוסה בבדיקות אוטומטיות. יעלה לאוויר ברגע שהמספר יחובר ל-Meta |
 
 ## האתגר העסקי
 
@@ -35,8 +31,6 @@
 עוזר בוואטסאפ שמבוסס על Claude ומכיר את העסק: השירותים, סיפורי הלקוחות ואיך מתחיל פרויקט. הוא מבין מה העסק של הפונה צריך, שולח את סיפור הלקוח שמתאים לתחום שלו, וכשיש עניין אמיתי הוא אוסף את הפרטים וקובע שיחת היכרות.
 
 **ה-AI עונה, אדם מחליט.** העוזר אף פעם לא נותן מחירים, לא מבטיח לוחות זמנים ולא ממציא תוצאות. כל מה שמחוץ לבסיס הידע, וכל בקשה לדבר עם אדם, מועבר אליי עם סיכום של השיחה.
-
-**סטטוס:** המערכת נבנתה ונבדקה, וממתינה לחיבור מספר הוואטסאפ ל-Meta. עד אז היא עדיין לא עונה לפונים.
 
 ## יכולות מרכזיות
 
@@ -76,10 +70,6 @@ flowchart LR
 | מפתחות | המפתחות נמצאים רק במשתני הסביבה של Netlify, אף פעם לא בריפו |
 | חשיפת רשימת הלידים | הגישה לרשימת הלידים דורשת טוקן מנהל פרטי |
 
-## בדיקות
-
-11 בדיקות אוטומטיות מריצות את כל התהליך עם הודעות וואטסאפ מדומות ו-AI מדומה, בלי רשת ובלי מפתחות: בדיקת חתימה, לחיצת יד, זיכרון שיחה, הודעה כפולה, איסוף ליד והתראה, גיבוי במקרה של שגיאה, הודעות שאינן טקסט, איפוס שיחה ותמונת הפתיחה.
-
 ## טכנולוגיות
 
 Node.js · Claude API (Claude Opus 5.5) · WhatsApp Cloud API (Meta Graph API) · Netlify Functions · Netlify Blobs
@@ -107,7 +97,6 @@ Node.js · Claude API (Claude Opus 5.5) · WhatsApp Cloud API (Meta Graph API) �
 | **Client** | My own AI business: this bot answers the people who contact me |
 | **My role** | Conversation design, knowledge base, development, security and deployment |
 | **Channel** | WhatsApp Business Platform (Cloud API) on a dedicated number |
-| **Status** | Built and covered by automated tests; going live once the number is connected to Meta |
 
 ## The business challenge
 
@@ -156,15 +145,6 @@ flowchart LR
 | Sensitive data | The assistant never asks for IDs, passwords or payment details |
 | Secrets | Keys live only in Netlify environment variables, never in the repository |
 | Lead list exposure | The leads endpoint requires a private admin token |
-
-## Tests
-
-11 automated tests run the whole flow with simulated WhatsApp messages and a simulated AI, without network or keys: signature check, handshake, conversation memory, duplicate delivery, lead capture and alert, fallback on errors, non-text messages, conversation reset and the welcome image.
-
-```bash
-npm install
-npm test
-```
 
 ## Project structure
 
